@@ -1,0 +1,20 @@
+{
+  "name": "sagemaker_scikit_learn_extension",
+  "package": "sagemaker-scikit-learn-extension",
+  "version": "1.0.0",
+  "title": "مكتبة sagemaker_scikit_learn_extension — مكتبة sagemaker_sklearn_extension للغة APL للغة APL",
+  "description": "مكتبة sagemaker_sklearn_extension للغة APL. كلمات عربية للغة APL تلف حزمة sagemaker_sklearn_extension.",
+  "entry": "sagemaker_scikit_learn_extension_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sagemaker-scikit-learn-extension"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sagemaker_scikit_learn_extension"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sagemaker_scikit_learn_extension"
+}
