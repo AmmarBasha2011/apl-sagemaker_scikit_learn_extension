@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة sagemaker_scikit_learn_extension للغة APL
 
 مكتبة sagemaker_sklearn_extension للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sagemaker_sklearn_extension`.
